@@ -16,9 +16,6 @@ This project presents an interactive Bank Campaign Performance Dashboard develop
 - Weekend Conversion Trend
 - Customer Campaign Analysis
 
-## Dashboard Preview
-
-![Bank Campaign Dashboard](dashboard-preview.png)
 
 ## Project File
 The Power BI dashboard file (`.pbix`) is available in this repository.
